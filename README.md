@@ -249,8 +249,8 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 
 **Viresh R**
 
-- GitHub: [@veereshr4446](https://github.com/veereshr4446)
-- Project: [CROPIX](https://github.com/veereshr4446/CROPIX)
+- GitHub: [@veereshr4446](https://github.com/veeresh520)
+- Project: [CROPIX](https://github.com/veeresh520/CROPIX)
 
 ---
 
