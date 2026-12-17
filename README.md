@@ -2,7 +2,7 @@
 
 **A fast, browser-based image cropper for sprite sheets and multi-region assets.**
 
-Cropix lets you upload a single image, drag to select any number of regions, and export them all as individual PNGs in one click — no backend, no sign-up, no upload to a server. Everything runs client-side.
+Cropix lets you upload a single image, drag to select any number of regions, and export them all as individual PNGs in one click — no backend, no sign-up, no upload to a server. Everything runs client-side.Easy to use.
 
 [**Live Demo**](https://veereshr4446.github.io/CROPIX/) · [**Report Bug**](https://github.com/veereshr4446/CROPIX/issues) · [**Request Feature**](https://github.com/veereshr4446/CROPIX/issues)
 
